@@ -2,6 +2,6 @@
 
 See one of:
 
-* [stringutils](#stringutils) - selections, transitions, data, localization, colors, etc.
+* [stringutils](#stringutils) - operations on string
 
-## [(stringutils)](stringutils)
+## [stringutils](stringutils)
