@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **API Reference**
 
-See one of:
+## Packages:
 
 * [stringutils](#stringutils) - operations on string
 
