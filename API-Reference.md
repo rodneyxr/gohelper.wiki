@@ -4,4 +4,4 @@ See one of:
 
 * [stringutils](#stringutils) - selections, transitions, data, localization, colors, etc.
 
-## [(stringutils)](api/stringutils)
+## [(stringutils)](API-Reference/stringutils)
