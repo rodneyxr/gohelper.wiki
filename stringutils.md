@@ -16,7 +16,7 @@ stringutils.Reverse("hello") = "olleh"
 *  `string` - A new string in the reverse order of *utf8Str*.
 
 ## ReverseCC
-<b><code>func ReverseCC(utf8Str string) string`</code></b>
+<b><code>func ReverseCC(utf8Str string) string</code></b>
 
 ReverseCC reverses a string while preserving combining characters. Interprets its argument as UTF-8 and ignores bytes that do not form valid UTF-8. The return value is UTF-8. This version of function is about three times slower than Reverse. You should only use this function if you require preservation of combining characters.
 ```
