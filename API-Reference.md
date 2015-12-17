@@ -5,4 +5,5 @@
 * [stringutils](#stringutils) - operations on string
 
 ## [stringutils](stringutils)
-* [Reverse](stringutils#reverse) - Reverses a string.
+* [Reverse](stringutils#Reverse) - Reverses a string.
+* [ReverseCC](stringutils#ReverseCC) - Reverses a string while preserving combining characters.
